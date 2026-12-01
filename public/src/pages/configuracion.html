@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InvenTrack - Configuración</title>
+
+    <link rel="stylesheet" href="../styles/estilo.css">
+    <link rel="stylesheet" href="../styles/configuracion.css">
+
+</head>
+
+
+<body>
+
+    <div class="contenedor">
+
+
+        <!-- =================================
+             BARRA LATERAL
+        ================================== -->
+
+        <aside class="sidebar">
+
+            <!-- PERFIL -->
+
+            <div class="perfil">
+
+                <div class="foto-perfil">
+
+                    <img
+                        src="../assents/img/usuario.jpg"
+                        alt="Foto de usuario"
+                    >
+
+                </div>
+
+                <h3>User1234</h3>
+
+            </div>
+
+
+            <!-- MENÚ -->
+
+            <nav class="menu">
+
+                <a href="../pages/productos.html">
+                    PRODUCTOS
+                </a>
+
+                <a href="../pages/salidas.html">
+                    SALIDAS
+                </a>
+
+                <a href="../pages/reportes.html">
+                    REPORTES
+                </a>
+
+                <a href="../pages/configuracion.html" class="activo">
+                    CONFIGURACION
+                </a>
+
+            </nav>
+
+
+            <!-- CERRAR SESIÓN -->
+
+            <a href="#" class="cerrar-sesion" id="btnCerrarSesion">
+                CERRAR SESION
+            </a>
+
+        </aside>
+
+
+
+        <!-- =================================
+             CONTENIDO PRINCIPAL
+        ================================== -->
+
+        <main class="contenido-configuracion">
+
+
+            <h1>CONFIGURACIÓN</h1>
+
+
+            <!-- =================================
+                 PANEL DE OPCIONES
+            ================================== -->
+
+            <section class="panel-configuracion">
+
+
+                <button class="opcion-configuracion" id="modificarProducto">
+
+                    Modificar un Producto
+
+                </button>
+
+
+                <button class="opcion-configuracion" id="eliminarProducto">
+
+                    Eliminar un Producto
+
+                </button>
+
+
+                <button class="opcion-configuracion" id="modificarAlertas">
+
+                    Modificar Alertas
+
+                </button>
+
+
+                <button class="opcion-configuracion" id="permisos">
+
+                    Asignación de permisos
+
+                </button>
+
+
+                <button class="opcion-configuracion" id="ayuda">
+
+                    Ayuda y soporte
+
+                </button>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+    <script src="../js/configuracion.js"></script>
+
+</body>
+
+</html>

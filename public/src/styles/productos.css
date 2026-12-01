@@ -1,0 +1,615 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f6;
+}
+
+
+/* CONTENEDOR GENERAL */
+
+.contenedor {
+    display: flex;
+    min-height: 100vh;
+    padding: 18px;
+}
+
+
+/* BARRA LATERAL */
+
+.sidebar {
+    width: 202px;
+    background-color: #1f435b;
+    border-radius: 30px;
+    padding: 30px 16px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* PERFIL */
+
+.perfil {
+    text-align: center;
+}
+
+.foto-perfil {
+    width: 105px;
+    height: 105px;
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.perfil h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* MENU */
+
+.menu {
+    margin-top: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.menu a,
+.cerrar-sesion {
+    text-decoration: none;
+    color: #b9b9b9;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu .activo {
+    color: white;
+}
+
+
+/* CERRAR SESIÓN */
+
+.cerrar-sesion {
+    margin-top: auto;
+    margin-left: 18px;
+    margin-bottom: 45px;
+}
+
+
+/* CONTENIDO */
+
+.contenido {
+    flex: 1;
+    padding: 10px 55px;
+}
+
+
+/* TITULO */
+
+.contenido h1 {
+    text-align: center;
+    font-size: 52px;
+    margin: 5px 0 25px;
+}
+
+
+/* BARRA DE HERRAMIENTAS */
+
+.barra-herramientas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+
+/* NOTIFICACIONES */
+
+.notificacion {
+    font-size: 34px;
+}
+
+
+/* BUSCADOR */
+
+.buscador {
+    width: 710px;
+    height: 64px;
+
+    background-color: #285876;
+
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 20px;
+}
+
+.icono-busqueda {
+    color: white;
+    font-size: 40px;
+    line-height: 0;
+}
+
+.buscador input {
+    flex: 1;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-size: 18px;
+
+    margin-left: 15px;
+
+    /* Línea inferior */
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 7px;
+}
+
+
+/* FILTRO */
+
+.contenedor-filtro {
+    position: relative;
+}
+.menu-filtro {
+    position: absolute;
+
+    top: 55px;
+    right: 0;
+
+    width: 255px;
+
+    background-color: #1f435b;
+
+    border-radius: 30px;
+
+    padding: 20px 15px;
+
+    z-index: 1000;
+
+    /*
+    IMPORTANTE:
+    El menú comienza OCULTO.
+    */
+
+    display: none;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ======================================
+   MOSTRAR EL MENÚ
+   ====================================== */
+
+.menu-filtro.mostrar {
+    display: block;
+}
+
+
+/* ======================================
+   CATEGORÍAS
+   ====================================== */
+
+.categoria {
+    width: 100%;
+
+    height: 45px;
+
+    background: transparent;
+
+    color: white;
+
+    border: none;
+    border-bottom: 3px solid #e5e5e5;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    text-align: center;
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.categoria:hover {
+    background-color: #285876;
+}
+
+
+/* QUITAR LÍNEA DE LA ÚLTIMA */
+
+.categoria:last-child {
+    border-bottom: none;
+}
+
+.btn-filtro {
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+}
+
+
+/* ICONO DE LAS TRES RAYAS */
+
+.btn-filtro i {
+    font-size: 30px;
+    color: #000000;
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.btn-filtro:hover i {
+    color: #285876;
+}
+
+
+/* ZONA DE PRODUCTOS */
+
+.zona-productos {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+
+/* PRODUCTOS */
+
+.productos {
+    display: flex;
+    gap: 53px;
+    margin-left: 20px;
+}
+
+
+/* TARJETA */
+
+.producto {
+    width: 148px;
+    background-color: #285876;
+}
+
+.producto img {
+    display: block;
+
+    width: 148px;
+    height: 148px;
+
+    object-fit: cover;
+}
+
+
+/* INFORMACIÓN */
+
+.informacion-producto {
+    color: white;
+    text-align: center;
+
+    padding: 12px 5px;
+}
+
+.informacion-producto p {
+    margin: 3px 0;
+    font-size: 17px;
+}
+
+
+/* NUEVO PRODUCTO */
+
+.nuevo-producto {
+    width: 380px;
+
+    min-height: 390px;
+
+    background-color: #1f435b;
+
+    border-radius: 30px;
+
+    padding: 30px 20px;
+
+    margin-right: 10px;
+}
+
+.nuevo-producto h2 {
+    color: white;
+    text-align: center;
+
+    font-size: 19px;
+
+    margin: 0 0 35px;
+}
+
+
+/* FORMULARIO */
+
+#formProducto {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#formProducto input {
+    height: 34px;
+
+    border: none;
+    border-radius: 20px;
+
+    padding: 0 15px;
+
+    text-align: center;
+
+    outline: none;
+
+    font-size: 15px;
+}
+#formProducto button {
+    width: 150px;
+    height: 38px;
+
+    margin: 20px auto 0;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #e5e5e5;
+
+    font-weight: bold;
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+#formProducto button:hover {
+    background-color: #ffffff;
+}
+/* ======================================
+   CAMPANA DE NOTIFICACIONES
+====================================== */
+
+.notificacion {
+
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-size: 22px;
+
+    color: #486a82;
+
+}
+
+.notificacion:hover {
+
+    color: #285876;
+
+}
+
+
+/* ======================================
+   CONTADOR DE ALERTAS
+====================================== */
+
+.contador-alertas {
+
+    position: absolute;
+
+    top: 1px;
+    right: 1px;
+
+    min-width: 17px;
+    height: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e53935;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 10px;
+    font-weight: bold;
+
+    padding: 2px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ======================================
+   PANEL DE NOTIFICACIONES
+====================================== */
+
+.panel-notificaciones {
+
+    display: none;
+
+    position: absolute;
+
+    top: 55px;
+    right: 0;
+
+    width: 320px;
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    z-index: 1000;
+
+}
+
+
+/* Cuando está abierto */
+
+.panel-notificaciones.mostrar {
+
+    display: block;
+
+}
+
+
+/* ======================================
+   ENCABEZADO
+====================================== */
+
+.encabezado-notificaciones {
+
+    padding: 15px 18px;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+.encabezado-notificaciones h3 {
+
+    margin: 0;
+
+    font-size: 17px;
+
+    color: #486a82;
+
+}
+
+
+/* ======================================
+   SIN ALERTAS
+====================================== */
+
+.sin-alertas {
+
+    margin: 0;
+
+    padding: 25px;
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 14px;
+
+}
+/* ======================================
+   CAMPO PARA SELECCIONAR IMAGEN
+====================================== */
+
+.campo-imagen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.campo-imagen label {
+    background-color: #285876;
+    color: white;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.campo-imagen label:hover {
+    background-color: #36799e;
+}
+
+.campo-imagen input[type="file"] {
+    display: none;
+}
+
+/* VISTA PREVIA */
+
+.vista-previa {
+    display: none;
+
+    width: 130px;
+    height: 130px;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    border: 2px solid #ffffff;
+}
+
+.vista-previa img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* Imagen cuando el producto no tiene fotografía */
+
+.imagen-sin-producto {
+    width: 148px;
+    height: 148px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #e3e3e3;
+    color: #285876;
+}
+
+.imagen-sin-producto i {
+    font-size: 35px;
+}
+
+.imagen-sin-producto p {
+    font-size: 13px;
+    margin: 0;
+}
